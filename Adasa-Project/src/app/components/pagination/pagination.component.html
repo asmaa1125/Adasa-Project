@@ -1,0 +1,10 @@
+<app-pagination-filters
+  [choosedBtn]="choosedCategory"
+  (sentBtn)="assign($event)"
+  (searchedValueEvent)="getSearchedValue($event)"
+></app-pagination-filters>
+
+<app-pagination-content
+  [category]="sentCategory"
+  [searchedValue]="searchedValue"
+></app-pagination-content>
